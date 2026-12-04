@@ -1,0 +1,102 @@
+# Setup guide (no coding needed)
+
+About 15 minutes, start to finish. Menu names in Claude and Google change from time to time; if a button has moved, look for the nearest match.
+
+## What you need
+
+- A **Claude account** (claude.ai or the Claude desktop app). Skills work on all plans; a paid plan gives you more room for long job searches.
+- A **Google account** for Google Drive. Tip: use a separate email just for your job search, so replies don't get lost.
+- Your **current CV**, ideally as a Word file (.docx). This exact file becomes your master; every tailored version keeps its design.
+
+Optional extras:
+- **Gmail** connected to Claude, so `status` can read replies and `followup` can save drafts.
+- **Claude in Chrome** (the browser extension), so the kit can fill application forms, search LinkedIn and read careers pages.
+
+---
+
+## Step 1: Download the skill
+
+1. On this GitHub page, click **`ultimate-job-search-kit.zip`** in the file list.
+2. Click the **Download** button (the down-arrow icon on the right).
+3. Keep the file zipped. Claude needs the .zip.
+
+## Step 2: Turn on code execution in Claude
+
+1. In Claude, open **Settings > Capabilities**.
+2. Turn on **Code execution and file creation** (it may be called **Create and edit files**).
+
+Skills need this to work. On Team or Enterprise plans, your workspace owner may need to switch on Skills for your organisation.
+
+## Step 3: Upload the skill
+
+1. Go to **Customize > Skills**.
+2. Click **+**, then **Create skill**, then **Upload a skill**.
+3. Choose `ultimate-job-search-kit.zip`.
+4. Make sure the toggle next to **ultimate-job-search-kit** is **on**.
+
+## Step 4: Connect Google Drive
+
+1. Open Claude's **Connectors** (in Settings, or the connectors directory).
+2. Find **Google Drive** and click **Connect**.
+3. Sign in with the Google account you'll use for your job search and allow access.
+4. If you see a separate **Google Sheets** connector, connect that too. The kit updates your tracker cell by cell, which needs edit access to Sheets. (The setup wizard tests this and tells you if anything is missing.)
+5. Optional: do the same for **Gmail**.
+
+When you start a chat, check the connectors are switched on for that chat (the tools/connectors menu in the message box).
+
+## Step 5 (optional): Install Claude in Chrome
+
+Install the Claude in Chrome extension from the Chrome Web Store and sign in with your Claude account. When the kit first visits a site such as LinkedIn or a careers page, Chrome may ask you to allow it for that site.
+
+Sign in to LinkedIn and any job portals yourself in that Chrome. The kit never types passwords or OTPs.
+
+## Step 6: Get your CV ready
+
+- Use your **best current version**. The kit only rewords; it doesn't redesign.
+- Word (.docx) is best. A PDF works, but the kit will offer to rebuild it as a matching Word file first, so edits don't shift the layout.
+- Make sure dates, titles and numbers are correct. The kit treats your CV as the truth.
+
+## Step 7: Run the setup wizard
+
+1. Start a **new chat** in Claude.
+2. Type: **`/ultimate-job-search-kit setup`** (or just "Set up my job search").
+3. Upload your CV when asked.
+4. Answer four short rounds of questions:
+   - **About you:** mostly pre-filled from your CV, so just confirm.
+   - **What you're looking for:** roles, cities, remote, experience, pay range.
+   - **Your CV rules:** how much may change, sections to lock, your "never claim" list.
+   - **People to avoid and accounts:** for example, keeping your current employer out of the search.
+5. The kit creates in your Google Drive:
+
+```
+Ultimate Job Hunt/
+├── Ultimate Job Tracker   (Summary, Profile, Tracker, Archive, Watchlist, Outreach)
+├── Master CV
+└── Applications/
+```
+
+## Step 8: Your first search
+
+Type **`/ultimate-job-search-kit search`**.
+
+You'll get a shortlist with fit scores and, for each good match, a folder in `Applications/` with your tailored CV and cover letter (Word + PDF). Everything is logged in the tracker.
+
+## A simple weekly routine
+
+| When | Say | Takes |
+|---|---|---|
+| Mon / Thu | `search` | 10 to 15 min |
+| After a search | `apply`, then click Submit on each prepared form | 15 min |
+| Wednesday | `outreach` or `network` | 15 min |
+| Friday | `status`, then `followup` | 10 min |
+| Weekend | `watchlist` | 10 min |
+
+## Troubleshooting
+
+| Problem | Fix |
+|---|---|
+| "Looks like we haven't set up yet" every time | Google Drive isn't connected in this chat, or the folder was renamed. Reconnect Drive, and keep the folder named "Ultimate Job Hunt". |
+| The skill doesn't seem to run | Check the skill's toggle is on in Customize > Skills, and code execution is on. Try typing `/ultimate-job-search-kit` to call it directly. |
+| A tailored CV runs onto an extra page | Tell the kit "keep it to one page" or lower the change level to Light (see CUSTOMISE-GUIDE.md). |
+| LinkedIn or a careers page won't open | Install Claude in Chrome, sign in to the site yourself, and allow the extension on that site. |
+| Gmail drafts aren't being saved | Your Gmail connection may be read-only. The kit will give you the text to paste instead. |
