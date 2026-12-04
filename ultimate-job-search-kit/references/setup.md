@@ -6,9 +6,11 @@ Re-running `setup` on an existing workspace shows the current answers and change
 
 ## Before the questions
 
-1. Check Google Drive is connected (SKILL.md Step 0). If it isn't, offer chat-only mode.
-2. Ask the user to **upload their current CV** (Word .docx preferred; PDF works but is harder to edit without changing the look). Explain in one line: "This exact CV becomes your master. Every tailored version keeps its design and only changes wording."
-3. Read the CV and pre-fill every answer you can (name, email, phone, city, current role, experience, skills). In each round, show what you pre-filled and ask the user to confirm or correct it, so they only type what's missing.
+1. Check **Google Drive** is connected (SKILL.md Step 0). If it isn't, offer chat-only mode.
+2. Check **Google Sheets** editing is available (a Google Sheets connector, or Drive with cell-editing tools). The tracker is updated cell by cell, so without it every search ends with rows the user has to type in. If it's missing, stop and ask the user to connect it now: *Plugins (or Settings) → Connectors → Google Sheets → Connect*, then switch it on for this chat. Continue only once it's connected, or if the user explicitly chooses to update the tracker by hand.
+3. Check **Claude in Chrome** is available in this chat. It isn't needed for setup, but say in one line that `search` and `apply` work far better with it (LinkedIn, Naukri and most portals block automated reading without a browser), and how to switch it on.
+4. Ask the user to **upload their current CV** (Word .docx preferred; PDF works but is harder to edit without changing the look). Explain in one line: "This exact CV becomes your master. Every tailored version keeps its design and only changes wording."
+5. Read the CV and pre-fill every answer you can (name, email, phone, city, current role, experience, skills). In each round, show what you pre-filled and ask the user to confirm or correct it, so they only type what's missing.
 
 ## Round 1: about you (confirm from the CV)
 

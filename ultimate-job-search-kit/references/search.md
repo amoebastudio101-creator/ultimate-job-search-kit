@@ -4,6 +4,8 @@ Find every new role that fits the user's Profile, score it, and build tailored d
 
 ## 1. Before searching
 
+- **Browser check.** If Claude in Chrome is not available in this chat, say so in the first line of your reply, before searching: LinkedIn, Naukri, iimjobs and most portals block automated reading, so results will be thinner. Tell the user how to switch it on (install the extension, sign in, and allow it for the chat), and offer to continue now with the sources that work without it.
+- **Tracker check.** If the tracker's cells can't be written, say so up front and ask the user to connect Google Sheets before you start, so the results get logged.
 - Read the Profile tab (targets, locations, skip list, freshness, experience band, pay range, fit threshold).
 - Read the **Tracker** and **Archive** tabs. A role is a duplicate if the same company and role, or the same job ID, appears in either. Skip duplicates.
 
@@ -32,6 +34,8 @@ Search in tiers. Tier 1 runs every time; Tier 2 runs the groups that match the u
 | Company careers pages | Handled by `watchlist`; `search` may follow a lead there | Always, when a listing points to one |
 
 **Company context (not a job source):** for each shortlisted company, a quick look at AmbitionBox or Glassdoor ratings may add one line to Why / Gaps (e.g. "Rating 3.1, reviews mention long hours"). Never drop a role on ratings alone.
+
+**Without a browser**, lean on sources that can be read directly: Google's job listings (search "<role> jobs <city>" and open the listing pages it links to), company careers pages (official applicant systems such as Greenhouse, Lever, Workday and SuccessFactors are usually readable), recruitment firms' own job pages, and the remote boards. Prefer pages that show the full job description and a posting date.
 
 Outside India, replace Tier 1 and the portals with that country's main boards and ask the user which they use.
 
@@ -68,6 +72,8 @@ Write one line of **Why / Gaps** for each: the strongest match and the biggest g
 Newest first. For each role: company, role, city, platform, posted date and age (e.g. "3 Dec, 1 day"), fit score, Why / Gaps, link.
 
 Then build documents for every role at or above the Profile's fit threshold, unless the user picks a subset.
+
+**Never end empty-handed.** If no role reaches the threshold, show the closest 3 with their scores and gaps, and offer to build a CV for the best one anyway (one-role mode). If fewer than 5 roles were found at all, say which sources couldn't be read and what would unlock them (usually Claude in Chrome), and suggest widening the search: more cities, remote, related titles, or a longer posting window.
 
 ## 6. Build documents
 

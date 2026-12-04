@@ -35,8 +35,8 @@ Everything lands in one Google Sheet tracker with a live summary of your job sea
 ## Quick start (about 15 minutes)
 
 1. Go to **[Releases](../../releases/latest)** (right sidebar) and download **`ultimate-job-search-kit.zip`** under Assets.
-2. In Claude: turn on code execution, then go to **Customize > Skills > + > Create skill > Upload a skill** and upload the zip.
-3. Connect **Google Drive** in Claude's connectors (Gmail and Claude in Chrome are optional extras).
+2. In Claude: turn on **Settings > Capabilities > Create and edit files**, then **Plugins > Add > Upload plugin** and upload the zip.
+3. Connect **Google Drive** and **Google Sheets** in Claude's connectors, and install **Claude in Chrome** (needed for LinkedIn, most job portals and filling forms). Gmail is optional.
 4. Start a new chat and say: **"Set up my job search"**. Upload your current CV when asked.
 
 Step-by-step, with screenshots-level detail: **[SETUP-GUIDE.md](SETUP-GUIDE.md)**
