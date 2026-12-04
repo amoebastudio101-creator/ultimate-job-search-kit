@@ -52,9 +52,8 @@ ultimate-job-search-kit/             ← the same skill, unzipped, so you can re
   assets/                       ← the tracker template setup uploads to your Drive
 templates/
   Ultimate Job Tracker.xlsx   ← optional tracker template for Google Sheets
-examples/                       ← made-up CVs to try the kit with, and a before/after
-  Riya Mehta-CV.docx
-  before-after.png
+examples/                       ← a made-up CV to try the kit with
+  Jane Doe-CV.docx
 SETUP-GUIDE.md
 CUSTOMISE-GUIDE.md
 ```
