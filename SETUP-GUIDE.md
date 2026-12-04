@@ -16,8 +16,8 @@ Optional extras:
 
 ## Step 1: Download the skill
 
-1. On this GitHub page, click **`ultimate-job-search-kit.zip`** in the file list.
-2. Click the **Download** button (the down-arrow icon on the right).
+1. On this GitHub page, click **Releases** in the right sidebar (or go straight to the [latest release](../../releases/latest)).
+2. Under **Assets**, click **`ultimate-job-search-kit.zip`**. It downloads.
 3. Keep the file zipped. Claude needs the .zip.
 
 ## Step 2: Turn on code execution in Claude
